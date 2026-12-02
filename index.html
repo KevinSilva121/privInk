@@ -168,8 +168,7 @@ function renderDoc(L, which, ctx) {
         var FALLBACK = "en";
         var EMAIL = "innovateappsco@gmail.com";
         var UPDATED = "2026-12-02";
-        var q = new URLSearchParams(location.search);
-        // Língua: a do endereço (?lang=), senão a primeira do navegador que a página tem, senão inglês.
+        // O endereço é sempre o mesmo. Língua: a primeira do navegador que a página tem, senão inglês.
         function detect() {
           var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
           for (var i = 0; i < list.length; i++) {
@@ -178,8 +177,8 @@ function renderDoc(L, which, ctx) {
           }
           return FALLBACK;
         }
-        var lang = T[q.get('lang')] ? q.get('lang') : detect();
-        var doc = q.get('doc') === 'terms' || /^#(terms|termos)$/.test(location.hash) ? 'terms' : 'privacy';
+        var lang = detect();
+        var doc = 'privacy';
         var main = document.getElementById('doc');
         function show() {
           var L = T[lang];
@@ -200,23 +199,18 @@ function renderDoc(L, which, ctx) {
             b.setAttribute('aria-pressed', String(b.dataset.doc === doc));
           });
         }
-        // Os botões trocam na mesma página; o endereço guarda a escolha (dá para mandar o link assim).
-        function remember() {
-          history.replaceState(null, '', '?lang=' + lang + (doc === 'terms' ? '&doc=terms' : ''));
-        }
+        // Os botões trocam o texto na mesma página, sem mudar o endereço.
         document.getElementById('langGroup').addEventListener('click', function (e) {
           var b = e.target.closest('[data-lang]');
           if (!b) return;
           lang = b.dataset.lang;
           show();
-          remember();
         });
         document.getElementById('docGroup').addEventListener('click', function (e) {
           var b = e.target.closest('[data-doc]');
           if (!b) return;
           doc = b.dataset.doc;
           show();
-          remember();
           window.scrollTo({ top: 0 });
         });
         show();

@@ -4,11 +4,9 @@ Página única com a **política de privacidade** e os **termos de uso** do app 
 
 **Endereço (para o Google Play e a App Store):** https://kevinsilva121.github.io/privInk/
 
+- **Endereço fixo:** é sempre o mesmo; trocar de língua ou de documento não muda o fim do endereço.
 - **Sem menu:** botões no topo trocam o documento (política ou termos) e a língua, na mesma página.
 - **Língua:** a página abre na língua do navegador; se não for uma das 10, abre em inglês.
-- **Links diretos**, se precisar:
-  - `?lang=pt` abre em português (vale para todas as línguas: `pt`, `en`, `es`, `fr`, `de`, `it`, `ru`, `zh`, `ja`, `ko`);
-  - `?doc=terms` abre nos termos de uso.
 - **Sem JavaScript:** a política aparece em inglês.
 - **Privacidade da própria página:** não usa cookies, análise nem nada de fora; é um arquivo só (`index.html`) mais o ícone.
 
