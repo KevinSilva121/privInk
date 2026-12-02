@@ -1,0 +1,152 @@
+{
+  "name": "Español",
+  "tag": "es",
+  "ui": {
+    "pageTitle": "Provink · Privacidad y términos",
+    "docPrivacy": "Política de privacidad",
+    "docTerms": "Términos de uso",
+    "language": "Idioma",
+    "document": "Documento",
+    "updated": "Última actualización: {date}",
+    "contact": "Contacto: {email}",
+    "rights": "Todos los derechos reservados."
+  },
+  "privacy": {
+    "title": "Política de privacidad de Provink",
+    "intro": "Provink es una app para probarte tatuajes en una foto de tu cuerpo, desarrollada por Innovate Apps Co. Esta política explica qué datos usa la app y qué pasa con ellos. En resumen: tus fotos y tus proyectos se quedan solo en tu dispositivo. La app no tiene servidores, no pide registro y no recopila datos personales.",
+    "sections": [
+      {
+        "h": "Resumen",
+        "ul": [
+          "Las fotos, los diseños y los proyectos se procesan y se guardan solo en tu dispositivo.",
+          "La app no nos envía tus fotos ni ningún otro dato: no tenemos servidores.",
+          "No hay registro, inicio de sesión, anuncios, rastreo ni análisis de uso.",
+          "Provink Pro se compra a través de Google Play o de la App Store, que se encargan del pago."
+        ]
+      },
+      {
+        "h": "Datos que usa la app y dónde se guardan",
+        "ul": [
+          "**Fotos del cuerpo y diseños de tatuajes** que eliges o tomas con la cámara: se analizan en el propio dispositivo (la detección de la piel y del cuerpo usa modelos de MediaPipe incluidos en la app) para ajustar el tatuaje. No salen del dispositivo.",
+          "**Proyectos** (foto, tatuajes y ajustes): se guardan automáticamente en el almacenamiento de la app, en tu dispositivo. Puedes eliminarlos en la pantalla \"Mis proyectos\", y al desinstalar la app se borra todo.",
+          "**Tu logo (Provink Pro)**: si eliges un logo, se guarda en el dispositivo para colocarlo en las fotos que guardes.",
+          "**Preferencias**: el idioma elegido, la configuración del logo y si Pro está activo se guardan en el dispositivo."
+        ]
+      },
+      {
+        "h": "Lo que no hacemos",
+        "ul": [
+          "No recopilamos nombres, direcciones de correo electrónico, ubicación, contactos, identificadores del dispositivo ni datos de uso.",
+          "No usamos cookies, herramientas de análisis, publicidad ni rastreo entre apps o sitios web.",
+          "No vendemos ni compartimos datos con nadie. La app bloquea las conexiones externas: incluso las estadísticas de uso que la biblioteca MediaPipe intentaría enviar a Google quedan bloqueadas."
+        ]
+      },
+      {
+        "h": "Permisos",
+        "ul": [
+          "**Cámara**: solo para que tomes la foto del cuerpo o del tatuaje en el momento, cuando lo pidas.",
+          "**Fotos y archivos**: para que elijas la foto y el diseño. La app solo accede a los archivos que eliges.",
+          "**Guardar en Fotos** (iPhone): para guardar la imagen con el tatuaje cuando lo pidas."
+        ],
+        "p": ["Puedes denegar o retirar estos permisos en la configuración del dispositivo. El resto de la app sigue funcionando."]
+      },
+      {
+        "h": "Guardar y compartir archivos",
+        "p": ["Cuando guardas la foto, la plantilla en PDF o un archivo de proyecto, la app abre el menú del sistema y el archivo va adonde tú elijas (galería, otra app, impresora). A partir de ese momento, se aplica la política de quien recibe el archivo."]
+      },
+      {
+        "h": "Compras (Provink Pro)",
+        "ul": [
+          "El pago se realiza a través de Google Play (Android) o de la App Store (iPhone). No recibimos los datos de tu tarjeta ni del pago.",
+          "Para activar Pro, la app consulta a la tienda, en el propio dispositivo, si tu cuenta tiene la compra. Esta información no se nos envía.",
+          "La tienda trata los datos de la compra según su propia política: [Google](https://policies.google.com/privacy) y [Apple](https://www.apple.com/legal/privacy/)."
+        ]
+      },
+      {
+        "h": "Esta página",
+        "p": ["Esta página está alojada en GitHub Pages. GitHub puede registrar datos técnicos de acceso, como la dirección IP, según la [declaración de privacidad de GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Esta página no usa cookies ni análisis de uso."]
+      },
+      {
+        "h": "Niños",
+        "p": ["La app no está dirigida a menores de 13 años y no recopila datos de nadie, incluidos los niños."]
+      },
+      {
+        "h": "Tus derechos (LGPD y RGPD)",
+        "p": [
+          "Como no recopilamos ni guardamos tus datos fuera de tu dispositivo, tú lo controlas todo directamente: puedes ver, exportar (archivo de proyecto) y eliminar tus proyectos en la app, o desinstalar la app para borrarlo todo.",
+          "Si tienes dudas sobre privacidad o quieres ejercer tus derechos según la Ley General de Protección de Datos de Brasil (LGPD, Lei nº 13.709/2018) y, si estás en la Unión Europea, según el RGPD, escríbenos a {email}."
+        ]
+      },
+      {
+        "h": "Seguridad",
+        "p": ["Los datos se quedan en el área protegida de la app en tu dispositivo. Te recomendamos mantener activado el bloqueo de pantalla. Los archivos que exportas (fotos, PDF, proyectos) quedan bajo tu responsabilidad."]
+      },
+      {
+        "h": "Cambios en esta política",
+        "p": ["Si esta política cambia, actualizamos esta página y la fecha que aparece al principio."]
+      },
+      {
+        "h": "Contacto",
+        "p": ["Innovate Apps Co. · {email}"]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Términos de uso de Provink",
+    "intro": "Al usar Provink, aceptas estos términos. Si no estás de acuerdo, no uses la app.",
+    "sections": [
+      {
+        "h": "Qué es Provink",
+        "p": ["Provink es una app para ver cómo puede quedar un tatuaje en una foto de tu cuerpo, extraer diseños de fotos de tatuajes y crear plantillas para imprimir. Es una simulación: el resultado real depende del tatuador, de tu piel, de la cicatrización y de otros factores."]
+      },
+      {
+        "h": "Uso permitido",
+        "ul": [
+          "Recibes una licencia personal, no exclusiva e intransferible para usar la app en tus dispositivos, conforme a las reglas de la tienda en la que la descargaste.",
+          "No está permitido copiar ni revender la app, eludir Provink Pro ni usar la app para infringir leyes o vulnerar los derechos de otras personas."
+        ]
+      },
+      {
+        "h": "Tus fotos y diseños",
+        "ul": [
+          "Eres responsable de las imágenes que usas y debes tener derecho a usarlas. Usa fotos de otras personas solo con su autorización.",
+          "Los diseños de tatuajes pertenecen a quien los creó. Usa diseños de otras personas solo para probártelos y como referencia; para tatuarte el arte de otra persona, habla con el artista original o pide una versión propia.",
+          "Tus imágenes se quedan en tu dispositivo (consulta la política de privacidad). No tenemos acceso a ellas."
+        ]
+      },
+      {
+        "h": "Provink Pro",
+        "ul": [
+          "Provink Pro es una compra única, sin suscripción. Desbloquea varios tatuajes en la misma foto, fotos sin marca de agua y con más resolución, la plantilla en tamaño real y tu logo en las fotos.",
+          "La compra la realiza y la cobra Google Play o la App Store, según sus condiciones. Los reembolsos siguen las reglas de la tienda.",
+          "Pro queda vinculado a la cuenta de la tienda usada en la compra. En otro dispositivo con la misma cuenta, toca \"Restaurar compras\". Las compras hechas en Android y en iPhone son independientes.",
+          "Las funciones pueden mejorar con el tiempo. Las funciones de Pro siguen desbloqueadas para quienes lo compraron en las versiones posteriores de la app."
+        ]
+      },
+      {
+        "h": "Plantillas e impresión",
+        "p": ["Antes de usar una plantilla, comprueba el tamaño con la regla de 5 cm impresa en la hoja. Usa el papel de tatuaje temporal y los demás materiales según las instrucciones del fabricante y haz antes una prueba en la piel. Un tatuaje permanente debe hacerlo un profesional."]
+      },
+      {
+        "h": "Sin garantías",
+        "p": ["La app se ofrece \"tal cual\". Hacemos todo lo posible para que funcione bien, pero no garantizamos que la simulación sea exacta ni que la app funcione sin errores en todos los dispositivos."]
+      },
+      {
+        "h": "Limitación de responsabilidad",
+        "p": ["En la medida permitida por la ley, Innovate Apps Co. no se responsabiliza de las decisiones tomadas a partir de la simulación, del trabajo de los tatuadores, de las reacciones en la piel ni de la pérdida de proyectos guardados en el dispositivo. Nada de lo dispuesto en estos términos limita los derechos que te reconocen las normas de protección al consumidor."]
+      },
+      {
+        "h": "Cambios en estos términos",
+        "p": ["Podemos actualizar estos términos. La fecha que aparece al principio indica la versión vigente. Si sigues usando la app después de un cambio, aceptas los nuevos términos."]
+      },
+      {
+        "h": "Ley aplicable",
+        "p": ["Estos términos se rigen por las leyes de Brasil. Si eres consumidor, también puedes acudir a los tribunales de tu lugar de residencia."]
+      },
+      {
+        "h": "Contacto",
+        "p": ["Innovate Apps Co. · {email}"]
+      }
+    ]
+  }
+}

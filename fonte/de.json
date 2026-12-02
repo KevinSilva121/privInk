@@ -1,0 +1,180 @@
+{
+  "name": "Deutsch",
+  "tag": "de",
+  "ui": {
+    "pageTitle": "Provink · Datenschutz und Nutzungsbedingungen",
+    "docPrivacy": "Datenschutz­erklärung",
+    "docTerms": "Nutzungs­bedingungen",
+    "language": "Sprache",
+    "document": "Dokument",
+    "updated": "Zuletzt aktualisiert: {date}",
+    "contact": "Kontakt: {email}",
+    "rights": "Alle Rechte vorbehalten."
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung von Provink",
+    "intro": "Provink ist eine App, mit der Sie Tattoos auf einem Foto Ihres Körpers ausprobieren können, entwickelt von Innovate Apps Co. Diese Datenschutzerklärung erläutert, welche Daten die App verwendet und was mit ihnen geschieht. Kurz gesagt: Ihre Fotos und Projekte bleiben ausschließlich auf Ihrem Gerät. Die App hat keine Server, erfordert keine Registrierung und erhebt keine personenbezogenen Daten.",
+    "sections": [
+      {
+        "h": "Zusammenfassung",
+        "ul": [
+          "Fotos, Motive und Projekte werden ausschließlich auf Ihrem Gerät verarbeitet und gespeichert.",
+          "Die App sendet weder Ihre Fotos noch andere Daten an uns: Wir haben keine Server.",
+          "Es gibt keine Registrierung, keine Anmeldung, keine Werbung, kein Tracking und keine Nutzungsanalyse.",
+          "Provink Pro wird über Google Play oder den App Store gekauft, die die Zahlung abwickeln."
+        ]
+      },
+      {
+        "h": "Welche Daten die App verwendet und wo sie bleiben",
+        "ul": [
+          "**Körperfotos und Tattoo-Motive**, die Sie auswählen oder mit der Kamera aufnehmen: Sie werden direkt auf dem Gerät analysiert (die Haut- und Körpererkennung nutzt MediaPipe-Modelle, die in die App integriert sind), um das Tattoo anzupassen. Sie verlassen das Gerät nie.",
+          "**Projekte** (Foto, Tattoos und Anpassungen): Sie werden automatisch im Speicher der App auf Ihrem Gerät abgelegt. Sie können sie auf dem Bildschirm „Meine Projekte“ löschen, und beim Deinstallieren der App wird alles gelöscht.",
+          "**Ihr Logo (Provink Pro)**: Wenn Sie ein Logo auswählen, wird es auf dem Gerät gespeichert, damit es auf die Fotos gesetzt werden kann, die Sie speichern.",
+          "**Einstellungen**: Die gewählte Sprache, die Logo-Einstellungen und die Angabe, ob Pro aktiv ist, werden auf dem Gerät gespeichert."
+        ]
+      },
+      {
+        "h": "Was wir nicht tun",
+        "ul": [
+          "Wir erheben keine Namen, E-Mail-Adressen, Standortdaten, Kontakte, Gerätekennungen oder Nutzungsdaten.",
+          "Wir verwenden keine Cookies, keine Analysetools, keine Werbung und kein app- oder websiteübergreifendes Tracking.",
+          "Wir verkaufen keine Daten und geben sie an niemanden weiter. Die App blockiert Verbindungen nach außen: Selbst die Nutzungsstatistiken, die die MediaPipe-Bibliothek an Google zu senden versuchen würde, werden blockiert."
+        ]
+      },
+      {
+        "h": "Berechtigungen",
+        "ul": [
+          "**Kamera**: nur damit Sie das Foto des Körpers oder des Tattoos sofort aufnehmen können, wenn Sie dies möchten.",
+          "**Fotos und Dateien**: damit Sie das Foto und das Motiv auswählen können. Die App greift nur auf die Dateien zu, die Sie auswählen.",
+          "**In Fotos speichern** (iPhone): um das Bild mit dem Tattoo zu speichern, wenn Sie dies möchten."
+        ],
+        "p": [
+          "Sie können diese Berechtigungen in den Einstellungen Ihres Geräts verweigern oder widerrufen. Der Rest der App funktioniert weiterhin."
+        ]
+      },
+      {
+        "h": "Dateien speichern und teilen",
+        "p": [
+          "Wenn Sie das Foto, die Druckvorlage als PDF oder eine Projektdatei speichern, öffnet die App das Systemmenü, und die Datei geht dorthin, wohin Sie möchten (Galerie, andere App, Drucker). Ab diesem Zeitpunkt gelten die Datenschutzbestimmungen desjenigen, der die Datei erhält."
+        ]
+      },
+      {
+        "h": "Käufe (Provink Pro)",
+        "ul": [
+          "Die Zahlung wird über Google Play (Android) oder den App Store (iPhone) abgewickelt. Wir erhalten weder Ihre Karten- noch Ihre Zahlungsdaten.",
+          "Um Pro freizuschalten, fragt die App direkt auf dem Gerät beim Store nach, ob Ihr Konto den Kauf enthält. Diese Information wird nicht an uns gesendet.",
+          "Der Store verarbeitet die Kaufdaten gemäß seinen eigenen Datenschutzbestimmungen: [Google](https://policies.google.com/privacy) und [Apple](https://www.apple.com/legal/privacy/)."
+        ]
+      },
+      {
+        "h": "Diese Seite",
+        "p": [
+          "Diese Seite wird auf GitHub Pages gehostet. GitHub kann technische Zugriffsdaten wie IP-Adressen gemäß der [Datenschutzerklärung von GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) protokollieren. Diese Seite verwendet keine Cookies und keine Nutzungsanalyse."
+        ]
+      },
+      {
+        "h": "Kinder",
+        "p": [
+          "Die App richtet sich nicht an Kinder unter 13 Jahren und erhebt von niemandem Daten, auch nicht von Kindern."
+        ]
+      },
+      {
+        "h": "Ihre Rechte (LGPD und DSGVO)",
+        "p": [
+          "Da wir Ihre Daten außerhalb Ihres Geräts weder erheben noch speichern, haben Sie alles direkt selbst in der Hand: Sie können Ihre Projekte in der App ansehen, exportieren (Projektdatei) und löschen oder die App deinstallieren, um alles zu löschen.",
+          "Bei Fragen zum Datenschutz oder um Ihre Rechte nach dem brasilianischen Allgemeinen Datenschutzgesetz (LGPD, Lei nº 13.709/2018) und, wenn Sie sich in der Europäischen Union befinden, nach der DSGVO auszuüben, wenden Sie sich an uns unter {email}."
+        ]
+      },
+      {
+        "h": "Sicherheit",
+        "p": [
+          "Die Daten bleiben im geschützten Speicherbereich der App auf Ihrem Gerät. Wir empfehlen, die Bildschirmsperre aktiviert zu lassen. Für Dateien, die Sie exportieren (Fotos, PDFs, Projekte), sind Sie selbst verantwortlich."
+        ]
+      },
+      {
+        "h": "Änderungen dieser Datenschutzerklärung",
+        "p": [
+          "Wenn sich diese Datenschutzerklärung ändert, aktualisieren wir diese Seite und das Datum oben."
+        ]
+      },
+      {
+        "h": "Kontakt",
+        "p": [
+          "Innovate Apps Co. · {email}"
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Nutzungsbedingungen von Provink",
+    "intro": "Mit der Nutzung von Provink stimmen Sie diesen Bedingungen zu. Wenn Sie nicht zustimmen, nutzen Sie die App nicht.",
+    "sections": [
+      {
+        "h": "Was Provink ist",
+        "p": [
+          "Provink ist eine App, mit der Sie sehen können, wie ein Tattoo auf einem Foto Ihres Körpers aussehen könnte, und mit der Sie Motive aus Tattoo-Fotos extrahieren und Druckvorlagen zum Ausdrucken erstellen können. Es handelt sich um eine Simulation: Das tatsächliche Ergebnis hängt vom Tätowierer, von Ihrer Haut, von der Heilung und von anderen Faktoren ab."
+        ]
+      },
+      {
+        "h": "Zulässige Nutzung",
+        "ul": [
+          "Sie erhalten eine persönliche, nicht exklusive und nicht übertragbare Lizenz zur Nutzung der App auf Ihren Geräten, gemäß den Regeln des Stores, aus dem Sie sie heruntergeladen haben.",
+          "Es ist nicht gestattet, die App zu kopieren oder weiterzuverkaufen, Provink Pro zu umgehen oder die App zu nutzen, um gegen Gesetze oder die Rechte anderer Personen zu verstoßen."
+        ]
+      },
+      {
+        "h": "Ihre Fotos und Motive",
+        "ul": [
+          "Sie sind für die Bilder verantwortlich, die Sie verwenden, und müssen das Recht haben, sie zu nutzen. Verwenden Sie Fotos anderer Personen nur mit deren Erlaubnis.",
+          "Tattoo-Motive gehören denjenigen, die sie geschaffen haben. Verwenden Sie Motive anderer Personen nur zum Ausprobieren und als Referenz; wenn Sie sich das Werk einer anderen Person tätowieren lassen möchten, sprechen Sie mit dem ursprünglichen Künstler oder bitten Sie um eine eigene Version.",
+          "Ihre Bilder bleiben auf Ihrem Gerät (siehe Datenschutzerklärung). Wir haben keinen Zugriff darauf."
+        ]
+      },
+      {
+        "h": "Provink Pro",
+        "ul": [
+          "Provink Pro ist ein einmaliger Kauf ohne Abonnement. Es schaltet mehrere Tattoos auf demselben Foto, Fotos ohne Wasserzeichen und in höherer Auflösung, Druckvorlagen in Originalgröße und Ihr Logo auf den Fotos frei.",
+          "Der Kauf wird über Google Play oder den App Store zu deren Bedingungen abgeschlossen und abgerechnet. Erstattungen richten sich nach den Regeln des Stores.",
+          "Pro ist an das Store-Konto gebunden, mit dem der Kauf getätigt wurde. Tippen Sie auf einem anderen Gerät mit demselben Konto auf „Käufe wiederherstellen“. Käufe unter Android und auf dem iPhone sind voneinander getrennt.",
+          "Die Funktionen können im Laufe der Zeit verbessert werden. Die Pro-Funktionen bleiben für Käufer auch in späteren Versionen der App freigeschaltet."
+        ]
+      },
+      {
+        "h": "Druckvorlagen und Drucken",
+        "p": [
+          "Bevor Sie eine Druckvorlage verwenden, prüfen Sie ihre Größe mit dem 5-cm-Lineal, das auf das Blatt gedruckt ist. Verwenden Sie Papier für temporäre Tattoos und andere Materialien gemäß den Anweisungen des Herstellers und machen Sie vorher einen Hauttest. Ein dauerhaftes Tattoo sollte von einem Profi gestochen werden."
+        ]
+      },
+      {
+        "h": "Keine Garantie",
+        "p": [
+          "Die App wird „so, wie sie ist“ bereitgestellt. Wir tun unser Bestes, damit sie gut funktioniert, garantieren aber nicht, dass die Simulation exakt ist oder dass die App auf jedem Gerät fehlerfrei funktioniert."
+        ]
+      },
+      {
+        "h": "Haftungsbeschränkung",
+        "p": [
+          "Soweit gesetzlich zulässig, haftet Innovate Apps Co. nicht für Entscheidungen, die auf Grundlage der Simulation getroffen werden, für die Arbeit von Tätowierern, für Hautreaktionen oder für den Verlust von Projekten, die auf dem Gerät gespeichert sind. Nichts in diesen Bedingungen schränkt die Rechte ein, die Ihnen das Verbraucherschutzrecht gewährt."
+        ]
+      },
+      {
+        "h": "Änderungen dieser Bedingungen",
+        "p": [
+          "Wir können diese Bedingungen aktualisieren. Das Datum oben zeigt die gültige Fassung. Wenn Sie die App nach einer Änderung weiter nutzen, akzeptieren Sie damit die neuen Bedingungen."
+        ]
+      },
+      {
+        "h": "Anwendbares Recht",
+        "p": [
+          "Für diese Bedingungen gilt brasilianisches Recht. Wenn Sie Verbraucher sind, können Sie sich auch an die Gerichte an Ihrem Wohnort wenden."
+        ]
+      },
+      {
+        "h": "Kontakt",
+        "p": [
+          "Innovate Apps Co. · {email}"
+        ]
+      }
+    ]
+  }
+}

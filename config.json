@@ -1,0 +1,6 @@
+{
+  "email": "innovateappsco@gmail.com",
+  "updated": "2026-12-02",
+  "order": ["pt", "en", "es", "fr", "de", "it", "ru", "zh", "ja", "ko"],
+  "fallback": "en"
+}

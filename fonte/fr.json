@@ -1,0 +1,152 @@
+{
+  "name": "Français",
+  "tag": "fr",
+  "ui": {
+    "pageTitle": "Provink · Confidentialité et conditions",
+    "docPrivacy": "Politique de confidentialité",
+    "docTerms": "Conditions d’utilisation",
+    "language": "Langue",
+    "document": "Document",
+    "updated": "Dernière mise à jour : {date}",
+    "contact": "Contact : {email}",
+    "rights": "Tous droits réservés."
+  },
+  "privacy": {
+    "title": "Politique de confidentialité de Provink",
+    "intro": "Provink est une application pour essayer des tatouages sur une photo de votre corps, développée par Innovate Apps Co. Cette politique explique quelles données l’application utilise et ce qu’il en advient. En résumé : vos photos et vos projets restent uniquement sur votre appareil. L’application n’a pas de serveurs, ne demande aucune inscription et ne collecte aucune donnée personnelle.",
+    "sections": [
+      {
+        "h": "Résumé",
+        "ul": [
+          "Les photos, les dessins et les projets sont traités et stockés uniquement sur votre appareil.",
+          "L’application ne nous envoie ni vos photos ni aucune autre donnée : nous n’avons pas de serveurs.",
+          "Il n’y a ni inscription, ni connexion, ni publicité, ni suivi, ni analyse d’utilisation.",
+          "Provink Pro s’achète via Google Play ou l’App Store, qui gèrent le paiement."
+        ]
+      },
+      {
+        "h": "Données utilisées par l’application et où elles restent",
+        "ul": [
+          "**Photos du corps et dessins de tatouage** que vous choisissez ou prenez avec la caméra : ils sont analysés sur l’appareil lui-même (la détection de la peau et du corps utilise des modèles MediaPipe intégrés à l’application) pour ajuster le tatouage. Ils ne quittent jamais l’appareil.",
+          "**Projets** (photo, tatouages et réglages) : enregistrés automatiquement dans le stockage de l’application, sur votre appareil. Vous pouvez les supprimer depuis l’écran « Mes projets », et désinstaller l’application efface tout.",
+          "**Votre logo (Provink Pro)** : si vous choisissez un logo, il est stocké sur l’appareil pour être apposé sur les photos que vous enregistrez.",
+          "**Préférences** : la langue choisie, les réglages du logo et l’indication que Pro est activé ou non sont stockés sur l’appareil."
+        ]
+      },
+      {
+        "h": "Ce que nous ne faisons pas",
+        "ul": [
+          "Nous ne collectons ni nom, ni adresse e-mail, ni localisation, ni contacts, ni identifiants de l’appareil, ni données d’utilisation.",
+          "Nous n’utilisons ni cookies, ni outils d’analyse, ni publicité, ni suivi entre applications ou sites web.",
+          "Nous ne vendons ni ne partageons de données avec qui que ce soit. L’application bloque les connexions vers l’extérieur : même les statistiques d’utilisation que la bibliothèque MediaPipe tenterait d’envoyer à Google sont bloquées."
+        ]
+      },
+      {
+        "h": "Autorisations",
+        "ul": [
+          "**Caméra** : uniquement pour que vous puissiez prendre sur le moment la photo du corps ou du tatouage, quand vous le demandez.",
+          "**Photos et fichiers** : pour que vous puissiez choisir la photo et le dessin. L’application n’accède qu’aux fichiers que vous choisissez.",
+          "**Enregistrer dans les photos** (iPhone) : pour enregistrer l’image avec le tatouage quand vous le demandez."
+        ],
+        "p": ["Vous pouvez refuser ou retirer ces autorisations dans les réglages de votre appareil. Le reste de l’application continue de fonctionner."]
+      },
+      {
+        "h": "Enregistrer et partager des fichiers",
+        "p": ["Lorsque vous enregistrez la photo, le transfert en PDF ou un fichier de projet, l’application ouvre le menu du système et le fichier va là où vous le choisissez (galerie, autre application, imprimante). À partir de là, c’est la politique de celui qui reçoit le fichier qui s’applique."]
+      },
+      {
+        "h": "Achats (Provink Pro)",
+        "ul": [
+          "Le paiement est géré par Google Play (Android) ou l’App Store (iPhone). Nous ne recevons pas les données de votre carte ni de votre paiement.",
+          "Pour débloquer Pro, l’application demande à la boutique, sur l’appareil lui-même, si votre compte possède l’achat. Cette information ne nous est pas envoyée.",
+          "La boutique traite les données d’achat selon sa propre politique : [Google](https://policies.google.com/privacy) et [Apple](https://www.apple.com/legal/privacy/)."
+        ]
+      },
+      {
+        "h": "Cette page",
+        "p": ["Cette page est hébergée sur GitHub Pages. GitHub peut enregistrer des données techniques d’accès, comme les adresses IP, conformément à la [déclaration de confidentialité de GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Cette page n’utilise ni cookies ni outils d’analyse."]
+      },
+      {
+        "h": "Enfants",
+        "p": ["L’application ne s’adresse pas aux enfants de moins de 13 ans et ne collecte de données auprès de personne, y compris des enfants."]
+      },
+      {
+        "h": "Vos droits (LGPD et RGPD)",
+        "p": [
+          "Comme nous ne collectons ni ne conservons vos données en dehors de votre appareil, vous contrôlez tout directement : vous pouvez consulter, exporter (fichier de projet) et supprimer vos projets dans l’application, ou désinstaller l’application pour tout effacer.",
+          "Pour toute question sur la confidentialité ou pour exercer vos droits au titre de la loi générale brésilienne sur la protection des données (LGPD, Lei nº 13.709/2018) et, si vous vous trouvez dans l’Union européenne, du RGPD, contactez-nous à {email}."
+        ]
+      },
+      {
+        "h": "Sécurité",
+        "p": ["Les données restent dans l’espace protégé de l’application sur votre appareil. Nous vous recommandons de garder le verrouillage de l’écran activé. Les fichiers que vous exportez (photos, PDF, projets) relèvent de votre responsabilité."]
+      },
+      {
+        "h": "Modifications de cette politique",
+        "p": ["Si cette politique change, nous mettons à jour cette page et la date indiquée en haut."]
+      },
+      {
+        "h": "Contact",
+        "p": ["Innovate Apps Co. · {email}"]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Conditions d’utilisation de Provink",
+    "intro": "En utilisant Provink, vous acceptez ces conditions. Si vous ne les acceptez pas, n’utilisez pas l’application.",
+    "sections": [
+      {
+        "h": "Qu’est-ce que Provink",
+        "p": ["Provink est une application pour voir à quoi pourrait ressembler un tatouage sur une photo de votre corps, extraire des dessins de photos de tatouages et générer des transferts à imprimer. Il s’agit d’une simulation : le résultat réel dépend du tatoueur, de votre peau, de la cicatrisation et d’autres facteurs."]
+      },
+      {
+        "h": "Utilisation autorisée",
+        "ul": [
+          "Vous recevez une licence personnelle, non exclusive et non transférable pour utiliser l’application sur vos appareils, selon les règles de la boutique où vous l’avez téléchargée.",
+          "Il n’est pas permis de copier ou de revendre l’application, de contourner Provink Pro ni d’utiliser l’application pour enfreindre des lois ou violer les droits d’autrui."
+        ]
+      },
+      {
+        "h": "Vos photos et dessins",
+        "ul": [
+          "Vous êtes responsable des images que vous utilisez et devez avoir le droit de les utiliser. N’utilisez des photos d’autres personnes qu’avec leur autorisation.",
+          "Les dessins de tatouage appartiennent à ceux qui les ont créés. N’utilisez les dessins d’autres personnes que pour les essayer et comme référence ; pour vous faire tatouer l’œuvre de quelqu’un, adressez-vous à l’artiste d’origine ou demandez votre propre version.",
+          "Vos images restent sur votre appareil (voir la politique de confidentialité). Nous n’y avons pas accès."
+        ]
+      },
+      {
+        "h": "Provink Pro",
+        "ul": [
+          "Provink Pro est un achat unique, sans abonnement. Il débloque plusieurs tatouages sur la même photo, des photos sans filigrane et en plus haute résolution, des transferts en taille réelle et votre logo sur les photos.",
+          "L’achat est effectué et facturé par Google Play ou l’App Store, selon leurs conditions. Les remboursements suivent les règles de la boutique.",
+          "Pro est lié au compte de la boutique utilisé pour l’achat. Sur un autre appareil avec le même compte, touchez « Restaurer les achats ». Les achats effectués sur Android et sur iPhone sont distincts.",
+          "Les fonctionnalités peuvent être améliorées au fil du temps. Les fonctionnalités Pro restent débloquées pour les acheteurs dans les versions ultérieures de l’application."
+        ]
+      },
+      {
+        "h": "Transferts et impression",
+        "p": ["Avant d’utiliser un transfert, vérifiez sa taille avec la règle de 5 cm imprimée sur la feuille. Utilisez le papier pour tatouage temporaire et les autres matériaux conformément aux instructions du fabricant et faites d’abord un test sur la peau. Les tatouages permanents doivent être réalisés par un professionnel."]
+      },
+      {
+        "h": "Absence de garantie",
+        "p": ["L’application est fournie « en l’état ». Nous faisons de notre mieux pour qu’elle fonctionne bien, mais nous ne garantissons pas que la simulation soit exacte ni que l’application fonctionne sans erreur sur tous les appareils."]
+      },
+      {
+        "h": "Limitation de responsabilité",
+        "p": ["Dans la mesure permise par la loi, Innovate Apps Co. n’est pas responsable des décisions prises sur la base de la simulation, du travail des tatoueurs, des réactions cutanées ni de la perte de projets stockés sur l’appareil. Rien dans ces conditions ne limite les droits que vous accorde le droit de la consommation."]
+      },
+      {
+        "h": "Modifications de ces conditions",
+        "p": ["Nous pouvons mettre à jour ces conditions. La date indiquée en haut correspond à la version en vigueur. Continuer à utiliser l’application après une modification signifie que vous acceptez les nouvelles conditions."]
+      },
+      {
+        "h": "Droit applicable",
+        "p": ["Ces conditions sont régies par le droit brésilien. Si vous êtes un consommateur, vous pouvez également saisir les tribunaux de votre lieu de résidence."]
+      },
+      {
+        "h": "Contact",
+        "p": ["Innovate Apps Co. · {email}"]
+      }
+    ]
+  }
+}

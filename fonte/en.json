@@ -1,0 +1,152 @@
+{
+  "name": "English",
+  "tag": "en",
+  "ui": {
+    "pageTitle": "Provink · Privacy and terms",
+    "docPrivacy": "Privacy policy",
+    "docTerms": "Terms of use",
+    "language": "Language",
+    "document": "Document",
+    "updated": "Last updated: {date}",
+    "contact": "Contact: {email}",
+    "rights": "All rights reserved."
+  },
+  "privacy": {
+    "title": "Provink privacy policy",
+    "intro": "Provink is an app for trying tattoos on a photo of your body, developed by Innovate Apps Co. This policy explains what data the app uses and what happens to it. In short: your photos and projects stay only on your device. The app has no servers, needs no sign-up and collects no personal data.",
+    "sections": [
+      {
+        "h": "Summary",
+        "ul": [
+          "Photos, designs and projects are processed and stored only on your device.",
+          "The app does not send your photos or any other data to us: we have no servers.",
+          "There is no sign-up, login, advertising, tracking or usage analytics.",
+          "Provink Pro is bought through Google Play or the App Store, which handle the payment."
+        ]
+      },
+      {
+        "h": "Data the app uses and where it stays",
+        "ul": [
+          "**Body photos and tattoo designs** you choose or take with the camera: they are analyzed on the device itself (skin and body detection uses MediaPipe models built into the app) to fit the tattoo. They never leave the device.",
+          "**Projects** (photo, tattoos and adjustments): saved automatically in the app's storage on your device. You can delete them on the \"My projects\" screen, and uninstalling the app deletes everything.",
+          "**Your logo (Provink Pro)**: if you choose a logo, it is stored on the device to be placed on the photos you save.",
+          "**Preferences**: the chosen language, the logo settings and whether Pro is active are stored on the device."
+        ]
+      },
+      {
+        "h": "What we don't do",
+        "ul": [
+          "We don't collect names, email addresses, location, contacts, device identifiers or usage data.",
+          "We don't use cookies, analytics tools, advertising or tracking across apps or websites.",
+          "We don't sell or share data with anyone. The app blocks outside connections: even the usage statistics the MediaPipe library would try to send to Google are blocked."
+        ]
+      },
+      {
+        "h": "Permissions",
+        "ul": [
+          "**Camera**: only so you can take the body or tattoo photo right away, when you ask to.",
+          "**Photos and files**: so you can choose the photo and the design. The app only accesses the files you choose.",
+          "**Save to photos** (iPhone): to save the image with the tattoo when you ask to."
+        ],
+        "p": ["You can deny or revoke these permissions in your device settings. The rest of the app keeps working."]
+      },
+      {
+        "h": "Saving and sharing files",
+        "p": ["When you save the photo, the PDF transfer or a project file, the app opens the system menu and the file goes wherever you choose (gallery, another app, printer). From then on, the policy of whoever receives the file applies."]
+      },
+      {
+        "h": "Purchases (Provink Pro)",
+        "ul": [
+          "Payment is handled by Google Play (Android) or the App Store (iPhone). We don't receive your card or payment details.",
+          "To unlock Pro, the app asks the store, on the device itself, whether your account has the purchase. This information is not sent to us.",
+          "The store handles purchase data under its own policy: [Google](https://policies.google.com/privacy) and [Apple](https://www.apple.com/legal/privacy/)."
+        ]
+      },
+      {
+        "h": "This page",
+        "p": ["This page is hosted on GitHub Pages. GitHub may log technical access data, such as IP addresses, under the [GitHub privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). This page uses no cookies or analytics."]
+      },
+      {
+        "h": "Children",
+        "p": ["The app is not directed at children under 13 and collects no data from anyone, including children."]
+      },
+      {
+        "h": "Your rights (LGPD and GDPR)",
+        "p": [
+          "Since we don't collect or keep your data outside your device, you control everything directly: you can view, export (project file) and delete your projects in the app, or uninstall the app to delete everything.",
+          "For privacy questions or to exercise your rights under Brazil's General Data Protection Law (LGPD, Law No. 13,709/2018) and, if you are in the European Union, the GDPR, contact us at {email}."
+        ]
+      },
+      {
+        "h": "Security",
+        "p": ["Data stays in the app's protected storage on your device. We recommend keeping your screen lock on. Files you export (photos, PDFs, projects) are your responsibility."]
+      },
+      {
+        "h": "Changes to this policy",
+        "p": ["If this policy changes, we update this page and the date at the top."]
+      },
+      {
+        "h": "Contact",
+        "p": ["Innovate Apps Co. · {email}"]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Provink terms of use",
+    "intro": "By using Provink, you agree to these terms. If you don't agree, don't use the app.",
+    "sections": [
+      {
+        "h": "What Provink is",
+        "p": ["Provink is an app for seeing how a tattoo might look on a photo of your body, extracting designs from tattoo photos and generating transfers to print. It is a simulation: the real result depends on the tattoo artist, your skin, healing and other factors."]
+      },
+      {
+        "h": "Permitted use",
+        "ul": [
+          "You receive a personal, non-exclusive, non-transferable license to use the app on your devices, under the rules of the store you downloaded it from.",
+          "You may not copy or resell the app, circumvent Provink Pro or use the app to break laws or violate other people's rights."
+        ]
+      },
+      {
+        "h": "Your photos and designs",
+        "ul": [
+          "You are responsible for the images you use and must have the right to use them. Use photos of other people only with their permission.",
+          "Tattoo designs belong to whoever created them. Use other people's designs only to try them on and as a reference; to get someone's artwork tattooed, talk to the original artist or ask for your own version.",
+          "Your images stay on your device (see the privacy policy). We have no access to them."
+        ]
+      },
+      {
+        "h": "Provink Pro",
+        "ul": [
+          "Provink Pro is a one-time purchase with no subscription. It unlocks several tattoos on the same photo, photos without watermark and at higher resolution, real-size transfers and your logo on photos.",
+          "The purchase is made and charged by Google Play or the App Store, under their terms. Refunds follow the store's rules.",
+          "Pro is tied to the store account used for the purchase. On another device with the same account, tap \"Restore purchases\". Purchases made on Android and on iPhone are separate.",
+          "Features may be improved over time. Pro features remain unlocked for buyers in later versions of the app."
+        ]
+      },
+      {
+        "h": "Transfers and printing",
+        "p": ["Before using a transfer, check its size with the 5 cm ruler printed on the sheet. Use temporary tattoo paper and other materials according to the manufacturer's instructions and do a skin test first. Permanent tattoos should be done by a professional."]
+      },
+      {
+        "h": "No warranty",
+        "p": ["The app is provided \"as is\". We do our best for it to work well, but we don't guarantee that the simulation is exact or that the app works without errors on every device."]
+      },
+      {
+        "h": "Limitation of liability",
+        "p": ["To the extent permitted by law, Innovate Apps Co. is not responsible for decisions made based on the simulation, for the work of tattoo artists, for skin reactions or for the loss of projects stored on the device. Nothing in these terms limits the rights granted to you by consumer protection law."]
+      },
+      {
+        "h": "Changes to these terms",
+        "p": ["We may update these terms. The date at the top shows the version in force. Continuing to use the app after a change means you accept the new terms."]
+      },
+      {
+        "h": "Governing law",
+        "p": ["These terms are governed by the laws of Brazil. If you are a consumer, you may also use the courts where you live."]
+      },
+      {
+        "h": "Contact",
+        "p": ["Innovate Apps Co. · {email}"]
+      }
+    ]
+  }
+}
